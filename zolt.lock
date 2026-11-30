@@ -1,8 +1,8 @@
 version = 7
-aliasFingerprint = "sha256:d90cec8440a4b2b962d47d54d0154c94707da04960c7399282082b4f1b3bee79"
-projectResolutionFingerprint = "sha256:bd206f05fee03ca1c5351ded8fa0c5827f146c2151df6b21e009cb774617d760"
-projectResolutionInputFingerprints = ["dependencies.api.workspace=sha256:e278f2c880bafff02f44f9d403dd68e11930a5f8e5c1d8c49e6cb9ae74963d17", "dependencies.api=sha256:4ce39b687df3a02e2eb24d4b1b2d55903971a2cfeb8593fba3cb52c81fd3bd9c", "dependencies.compile.workspace=sha256:5fa3d40686774c104593200c7c73594199c08f78e75617df760f179128c91d86", "dependencies.compile=sha256:e9114842454aadbd146e18f639f417ed38e289564e5ae9336b82e927bffe06f2", "dependencies.provided=sha256:3046b95c629a897e306812d079183e9b03c4672bc6b416d6c10691380cd494c9", "dependencies.test=sha256:e4ee2122e0f06c64ffb6745554b6485aae5be4f405c0193634c51b71d0b4d4b7", "dependencyMetadata=sha256:5045f40893540bf6e705e74ca8229ff72759e5477b2bf2205b1056dca2a789d2", "framework.quarkus=sha256:1a03038e3b6c11a6598e959b5526786bc942bd2d0e7cb6aec2401dcd36bafc1b", "framework.springBoot.native=sha256:cf597ee2519b656c8bdeb8a1aaaf81b8c9da20d7b82a94cb0643edd20e98e19f", "java=sha256:c822ebc7e176990dd66771c2496f47b8ee0f6451df7ddfa87c44aebff0a6edf6", "package=sha256:ba2fd61e998d4fab4a9205d2785ca9a48464a401346bebf655e28156a0a304c1", "repositories=sha256:e50e1129945e4af12f6d6b822fe1b5548c9425f8a3f0cfeadfb1fb4a646902e1", "schema=sha256:a08549d13c2f16087cfcaf4458dbe9436970632fe503bb7217f88c16428d2ddd", "versions=sha256:28cf0e47fdc47eace5fa8b32ca59b4c5096ad123011802f3f101b0e979198764"]
-workspaceResolutionInputFingerprint = "sha256:3074160b8c3cc0c2a4b9974bcb9cb84289cc19d3c69467b5d07a5d11c0ac3050"
+aliasFingerprint = "sha256:97ec5e8666eb762c26171699dda051691ea9c423384583097e88560b1282a1b2"
+projectResolutionFingerprint = "sha256:315335d9bf432174febd5c05cf699761b516725a00cb340f02ea6d09b786d06d"
+projectResolutionInputFingerprints = ["dependencies.api.workspace=sha256:e278f2c880bafff02f44f9d403dd68e11930a5f8e5c1d8c49e6cb9ae74963d17", "dependencies.api=sha256:4ce39b687df3a02e2eb24d4b1b2d55903971a2cfeb8593fba3cb52c81fd3bd9c", "dependencies.compile.workspace=sha256:5fa3d40686774c104593200c7c73594199c08f78e75617df760f179128c91d86", "dependencies.compile=sha256:e9114842454aadbd146e18f639f417ed38e289564e5ae9336b82e927bffe06f2", "dependencies.provided=sha256:2a66e2f5af3cb9443b63e2cc2494286cefe00a99233a691c477ad1b42226cd82", "dependencies.test=sha256:7151ef861dfcc379cbd1b25dd0aa5f15e374edbc0ce89831bff9df9ef127a299", "dependencyMetadata=sha256:9b6f01d352f28fac31bcdcea23a41cf308456aad8df642e958d375dfff2d35e5", "framework.quarkus=sha256:1a03038e3b6c11a6598e959b5526786bc942bd2d0e7cb6aec2401dcd36bafc1b", "framework.springBoot.native=sha256:cf597ee2519b656c8bdeb8a1aaaf81b8c9da20d7b82a94cb0643edd20e98e19f", "java=sha256:c822ebc7e176990dd66771c2496f47b8ee0f6451df7ddfa87c44aebff0a6edf6", "package=sha256:ba2fd61e998d4fab4a9205d2785ca9a48464a401346bebf655e28156a0a304c1", "repositories=sha256:e50e1129945e4af12f6d6b822fe1b5548c9425f8a3f0cfeadfb1fb4a646902e1", "schema=sha256:a08549d13c2f16087cfcaf4458dbe9436970632fe503bb7217f88c16428d2ddd", "versions=sha256:fc413a8e8fbf685ee8e761e672769347ba5596ad25028e569ed930eb7b544d0f"]
+workspaceResolutionInputFingerprint = "sha256:d05e596839db2926534a45f53dd9bb794c9c1c7aaff1510464981c373cde33a0"
 
 [[dependencyRoot]]
 member = "apps/zolt"
@@ -777,21 +777,21 @@ resolvedScope = "compile"
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-builder"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "provided"
 resolvedScope = "provided"
 
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-core-deployment"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "provided"
 resolvedScope = "provided"
 
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-junit"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "provided"
 resolvedScope = "provided"
 
@@ -805,28 +805,28 @@ resolvedScope = "provided"
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-arc-deployment"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "test"
 resolvedScope = "test"
 
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-bootstrap-app-model"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "test"
 resolvedScope = "test"
 
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-bootstrap-core"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "test"
 resolvedScope = "test"
 
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-core"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "test"
 resolvedScope = "test"
 
@@ -840,7 +840,7 @@ resolvedScope = "test"
 [[dependencyRoot]]
 member = "modules/zolt-quarkus"
 id = "io.quarkus:quarkus-test-common"
-version = "3.40.1.2"
+version = "3.40.2"
 lane = "test"
 resolvedScope = "test"
 
@@ -1423,137 +1423,137 @@ dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-arc-deployment"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = true
-jar = "blobs/v2/sha256/79092e94a3649f527430411368c1a376c1318372bbdd5a95b19a2f25b810722c/quarkus-arc-deployment-3.40.1.2.jar"
-pom = "blobs/v2/sha256/9db01c90f1a89801e5b468f34716b42702d0455e4de8414f2aef224c61db1592/quarkus-arc-deployment-3.40.1.2.pom"
-jarSha256 = "79092e94a3649f527430411368c1a376c1318372bbdd5a95b19a2f25b810722c"
-pomSha256 = "9db01c90f1a89801e5b468f34716b42702d0455e4de8414f2aef224c61db1592"
+jar = "blobs/v2/sha256/426087cce93e671c8669b17d9f8499288072007f9491ddc3719008ce420b98c1/quarkus-arc-deployment-3.40.2.jar"
+pom = "blobs/v2/sha256/4c2820f35f99a60a8fcd2ce9cf1913bbc1d94cbd3dbc11d7cf92dce6662b5530/quarkus-arc-deployment-3.40.2.pom"
+jarSha256 = "426087cce93e671c8669b17d9f8499288072007f9491ddc3719008ce420b98c1"
+pomSha256 = "4c2820f35f99a60a8fcd2ce9cf1913bbc1d94cbd3dbc11d7cf92dce6662b5530"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-arc-deployment -> 3.40.1.2 from [versions].quarkus"]
+policies = ["version-ref: io.quarkus:quarkus-arc-deployment -> 3.40.2 from [versions].quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-bootstrap-app-model"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = true
-jar = "blobs/v2/sha256/60213e297ddd5b203af7cac7ecddfb906fbd20b7193d6c8e19734ab8abaef99d/quarkus-bootstrap-app-model-3.40.1.2.jar"
-pom = "blobs/v2/sha256/bbfb6bf30a551090b5f58b9dfedbcf1f8849c2cfacd044e815942bface376d9e/quarkus-bootstrap-app-model-3.40.1.2.pom"
-jarSha256 = "60213e297ddd5b203af7cac7ecddfb906fbd20b7193d6c8e19734ab8abaef99d"
-pomSha256 = "bbfb6bf30a551090b5f58b9dfedbcf1f8849c2cfacd044e815942bface376d9e"
+jar = "blobs/v2/sha256/283f1ebb5cded4640e83f35be77eb074437c2504f2bbf8edd9fffb70250fe464/quarkus-bootstrap-app-model-3.40.2.jar"
+pom = "blobs/v2/sha256/15ac7f875733cb513f7066316878cd0744c630c6d30947c08407102ba25a9fdf/quarkus-bootstrap-app-model-3.40.2.pom"
+jarSha256 = "283f1ebb5cded4640e83f35be77eb074437c2504f2bbf8edd9fffb70250fe464"
+pomSha256 = "15ac7f875733cb513f7066316878cd0744c630c6d30947c08407102ba25a9fdf"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-bootstrap-app-model -> 3.40.1.2 from [versions].quarkus"]
+policies = ["version-ref: io.quarkus:quarkus-bootstrap-app-model -> 3.40.2 from [versions].quarkus"]
 dependencies = ["io.quarkus:quarkus-fs-util:1.4.2:jar:test", "io.smallrye.classfile:jdk-classfile-backport:26:jar:test", "org.jboss.logging:commons-logging-jboss-logging:2.0.0.Final:jar:test", "org.jboss.logging:jboss-logging:3.6.3.Final:jar:test"]
 
 [[package]]
 id = "io.quarkus:quarkus-bootstrap-core"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = true
-jar = "blobs/v2/sha256/cfc4fa17e3b4139ccef8e9f141e50d35f96034f0d673226e65a9becf97ab0b27/quarkus-bootstrap-core-3.40.1.2.jar"
-pom = "blobs/v2/sha256/cbb0fd8128c6ad06c33ad023468767121e2fd099ac2d321702fbe01a47fe2550/quarkus-bootstrap-core-3.40.1.2.pom"
-jarSha256 = "cfc4fa17e3b4139ccef8e9f141e50d35f96034f0d673226e65a9becf97ab0b27"
-pomSha256 = "cbb0fd8128c6ad06c33ad023468767121e2fd099ac2d321702fbe01a47fe2550"
+jar = "blobs/v2/sha256/be3007981d249b762c027533a136e085e9749e0b5b037305cfc368759b784564/quarkus-bootstrap-core-3.40.2.jar"
+pom = "blobs/v2/sha256/3a349f3c25d3d84090a92cbcec8e8289a8b883065c558c920f811f1d341bd38f/quarkus-bootstrap-core-3.40.2.pom"
+jarSha256 = "be3007981d249b762c027533a136e085e9749e0b5b037305cfc368759b784564"
+pomSha256 = "3a349f3c25d3d84090a92cbcec8e8289a8b883065c558c920f811f1d341bd38f"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-bootstrap-core -> 3.40.1.2 from [versions].quarkus"]
-dependencies = ["io.quarkus:quarkus-bootstrap-app-model:3.40.1.2:jar:test", "io.quarkus:quarkus-bootstrap-json:3.40.1.2:jar:test", "io.quarkus:quarkus-classloader-commons:3.40.1.2:jar:test", "io.quarkus:quarkus-value-registry:3.40.1.2:jar:test", "io.smallrye.common:smallrye-common-io:2.19.0:jar:test"]
+policies = ["version-ref: io.quarkus:quarkus-bootstrap-core -> 3.40.2 from [versions].quarkus"]
+dependencies = ["io.quarkus:quarkus-bootstrap-app-model:3.40.2:jar:test", "io.quarkus:quarkus-bootstrap-json:3.40.2:jar:test", "io.quarkus:quarkus-classloader-commons:3.40.2:jar:test", "io.quarkus:quarkus-value-registry:3.40.2:jar:test", "io.smallrye.common:smallrye-common-io:2.19.0:jar:test"]
 
 [[package]]
 id = "io.quarkus:quarkus-bootstrap-json"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/b142641236838b000745e705509440cfdd8bb1c51d365f720df9db5a480fcd27/quarkus-bootstrap-json-3.40.1.2.jar"
-pom = "blobs/v2/sha256/5717e3a40f8eb28eef0dc52af98c566918d27ba92bf7e48352ce0e91739f2e94/quarkus-bootstrap-json-3.40.1.2.pom"
-jarSha256 = "b142641236838b000745e705509440cfdd8bb1c51d365f720df9db5a480fcd27"
-pomSha256 = "5717e3a40f8eb28eef0dc52af98c566918d27ba92bf7e48352ce0e91739f2e94"
+jar = "blobs/v2/sha256/fb17adee54726ffb2d49de5be9af9c7edeb928ef7dad1cf3a348c54e12180528/quarkus-bootstrap-json-3.40.2.jar"
+pom = "blobs/v2/sha256/73162fcef6a525e3c51a739cc90db44f379df0da66fce515bc9ed16c4a94a683/quarkus-bootstrap-json-3.40.2.pom"
+jarSha256 = "fb17adee54726ffb2d49de5be9af9c7edeb928ef7dad1cf3a348c54e12180528"
+pomSha256 = "73162fcef6a525e3c51a739cc90db44f379df0da66fce515bc9ed16c4a94a683"
 members = ["modules/zolt-quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-bootstrap-runner"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/abdcb30b9e3c675bf6218f2bcfaa1f09e3d28f4604325173a6825d14eaa12297/quarkus-bootstrap-runner-3.40.1.2.jar"
-pom = "blobs/v2/sha256/a6c0043184a4c8835fe29e96988645fa88404bb5ec8d899d9464bb558d804663/quarkus-bootstrap-runner-3.40.1.2.pom"
-jarSha256 = "abdcb30b9e3c675bf6218f2bcfaa1f09e3d28f4604325173a6825d14eaa12297"
-pomSha256 = "a6c0043184a4c8835fe29e96988645fa88404bb5ec8d899d9464bb558d804663"
+jar = "blobs/v2/sha256/4bf9aeae0da49e9df37dea48717977cd56833295e08b30d89ee9c3b2ea448ac3/quarkus-bootstrap-runner-3.40.2.jar"
+pom = "blobs/v2/sha256/195382aa359c20cb03b58ebadef2ed76c26883af1bd4af3b0b5394544e27a86b/quarkus-bootstrap-runner-3.40.2.pom"
+jarSha256 = "4bf9aeae0da49e9df37dea48717977cd56833295e08b30d89ee9c3b2ea448ac3"
+pomSha256 = "195382aa359c20cb03b58ebadef2ed76c26883af1bd4af3b0b5394544e27a86b"
 members = ["modules/zolt-quarkus"]
-dependencies = ["io.quarkus:quarkus-classloader-commons:3.40.1.2:jar:test", "io.smallrye.common:smallrye-common-io:2.19.0:jar:test", "org.crac:crac:1.5.0:jar:test", "org.jboss.logging:jboss-logging:3.6.3.Final:jar:test", "org.jboss.logmanager:jboss-logmanager:3.2.2.Final:jar:test"]
+dependencies = ["io.quarkus:quarkus-classloader-commons:3.40.2:jar:test", "io.smallrye.common:smallrye-common-io:2.19.0:jar:test", "org.crac:crac:1.5.0:jar:test", "org.jboss.logging:jboss-logging:3.6.3.Final:jar:test", "org.jboss.logmanager:jboss-logmanager:3.2.2.Final:jar:test"]
 
 [[package]]
 id = "io.quarkus:quarkus-builder"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "provided"
 direct = true
-jar = "blobs/v2/sha256/bd3271720bb4306a3a36ba8ac523461a520887448e06fb82470c8e26952be724/quarkus-builder-3.40.1.2.jar"
-pom = "blobs/v2/sha256/56915d9e995f10c328ed0c309138d1470036287e6dfb4145baa63240554dab42/quarkus-builder-3.40.1.2.pom"
-jarSha256 = "bd3271720bb4306a3a36ba8ac523461a520887448e06fb82470c8e26952be724"
-pomSha256 = "56915d9e995f10c328ed0c309138d1470036287e6dfb4145baa63240554dab42"
+jar = "blobs/v2/sha256/0535c5620a8a204db3b39937fc15e9c3dfcde7f63a4f66363fc992e4cc49258d/quarkus-builder-3.40.2.jar"
+pom = "blobs/v2/sha256/9d2ae300f8310dd73436cd7300d721d85d5d198da45eaa7d480711f4c0d20993/quarkus-builder-3.40.2.pom"
+jarSha256 = "0535c5620a8a204db3b39937fc15e9c3dfcde7f63a4f66363fc992e4cc49258d"
+pomSha256 = "9d2ae300f8310dd73436cd7300d721d85d5d198da45eaa7d480711f4c0d20993"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-builder -> 3.40.1.2 from [versions].quarkus"]
+policies = ["version-ref: io.quarkus:quarkus-builder -> 3.40.2 from [versions].quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-classloader-commons"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/3f171c6fd5c7a8e3d4fc20c0aa26ab74d6c13b98b5543cd22b5f8af2e5a3f19b/quarkus-classloader-commons-3.40.1.2.jar"
-pom = "blobs/v2/sha256/ed9a4468b46f7e6d463659c346507f90a890131cbabe3c10df89d0e004c3fb7a/quarkus-classloader-commons-3.40.1.2.pom"
-jarSha256 = "3f171c6fd5c7a8e3d4fc20c0aa26ab74d6c13b98b5543cd22b5f8af2e5a3f19b"
-pomSha256 = "ed9a4468b46f7e6d463659c346507f90a890131cbabe3c10df89d0e004c3fb7a"
+jar = "blobs/v2/sha256/9edd9c503ea29dc204f2b77e608a553132fbb59a20f6b5d44d359321811d8fd2/quarkus-classloader-commons-3.40.2.jar"
+pom = "blobs/v2/sha256/3a7d9f493f7f2c87eee5641b56bce09f878ea04c5c442be2bba67aa8e6fdadab/quarkus-classloader-commons-3.40.2.pom"
+jarSha256 = "9edd9c503ea29dc204f2b77e608a553132fbb59a20f6b5d44d359321811d8fd2"
+pomSha256 = "3a7d9f493f7f2c87eee5641b56bce09f878ea04c5c442be2bba67aa8e6fdadab"
 members = ["modules/zolt-quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-core-deployment"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "provided"
 direct = true
-jar = "blobs/v2/sha256/ed7eaf38c71a94cee12339e2f41a7c235ed1bfdfd30e65c501b81283b5438a40/quarkus-core-deployment-3.40.1.2.jar"
-pom = "blobs/v2/sha256/c0d541eb20dac1fd13e7adc1ad30f5b1d7b0a340ed4456c314a6d67384fd5d96/quarkus-core-deployment-3.40.1.2.pom"
-jarSha256 = "ed7eaf38c71a94cee12339e2f41a7c235ed1bfdfd30e65c501b81283b5438a40"
-pomSha256 = "c0d541eb20dac1fd13e7adc1ad30f5b1d7b0a340ed4456c314a6d67384fd5d96"
+jar = "blobs/v2/sha256/7b6b563e06eb047a301fef908c1f077694e35bd7f7b620c92f9312b67b6f5c89/quarkus-core-deployment-3.40.2.jar"
+pom = "blobs/v2/sha256/bc23e3f51de16a5f7749d6495e0cdf87422022b773f4582aecffe3ee7d50587a/quarkus-core-deployment-3.40.2.pom"
+jarSha256 = "7b6b563e06eb047a301fef908c1f077694e35bd7f7b620c92f9312b67b6f5c89"
+pomSha256 = "bc23e3f51de16a5f7749d6495e0cdf87422022b773f4582aecffe3ee7d50587a"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-core-deployment -> 3.40.1.2 from [versions].quarkus"]
+policies = ["version-ref: io.quarkus:quarkus-core-deployment -> 3.40.2 from [versions].quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-core"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = true
-jar = "blobs/v2/sha256/f5adae417c5ce4bf24ecdcbe87d6a3b9d86ef1cb6d778ea20d9ecedf0822e056/quarkus-core-3.40.1.2.jar"
-pom = "blobs/v2/sha256/6330faecf14d21e2e1cf9115e6d95fb594663e11f1957baec9c091e809be21ad/quarkus-core-3.40.1.2.pom"
-jarSha256 = "f5adae417c5ce4bf24ecdcbe87d6a3b9d86ef1cb6d778ea20d9ecedf0822e056"
-pomSha256 = "6330faecf14d21e2e1cf9115e6d95fb594663e11f1957baec9c091e809be21ad"
+jar = "blobs/v2/sha256/afbb103956da40c0606ea334a2119772e7acadde5151b6fab165cc4e0066bbf8/quarkus-core-3.40.2.jar"
+pom = "blobs/v2/sha256/13e7fc412618ff4efcc9bfc26b719d80458539a78c092239026d49f113fe18ab/quarkus-core-3.40.2.pom"
+jarSha256 = "afbb103956da40c0606ea334a2119772e7acadde5151b6fab165cc4e0066bbf8"
+pomSha256 = "13e7fc412618ff4efcc9bfc26b719d80458539a78c092239026d49f113fe18ab"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-core -> 3.40.1.2 from [versions].quarkus"]
-dependencies = ["io.quarkus:quarkus-bootstrap-runner:3.40.1.2:jar:test", "io.quarkus:quarkus-development-mode-spi:3.40.1.2:jar:test", "io.quarkus:quarkus-fs-util:1.4.2:jar:test", "io.quarkus:quarkus-ide-launcher:3.40.1.2:jar:test", "io.quarkus:quarkus-value-registry:3.40.1.2:jar:test", "io.smallrye.common:smallrye-common-os:2.19.0:jar:test", "io.smallrye.config:smallrye-config:3.17.2:jar:test", "jakarta.annotation:jakarta.annotation-api:3.0.0:jar:test", "jakarta.enterprise:jakarta.enterprise.cdi-api:4.1.0:jar:test", "jakarta.inject:jakarta.inject-api:2.0.1:jar:test", "org.jboss.logging:jboss-logging:3.6.3.Final:jar:test", "org.jboss.logmanager:jboss-logmanager:3.2.2.Final:jar:test", "org.jboss.slf4j:slf4j-jboss-logmanager:2.0.2.Final:jar:test", "org.jboss.threads:jboss-threads:3.9.2:jar:test", "org.slf4j:slf4j-api:2.0.18:jar:test", "org.wildfly.common:wildfly-common:2.0.1:jar:test"]
+policies = ["version-ref: io.quarkus:quarkus-core -> 3.40.2 from [versions].quarkus"]
+dependencies = ["io.quarkus:quarkus-bootstrap-runner:3.40.2:jar:test", "io.quarkus:quarkus-development-mode-spi:3.40.2:jar:test", "io.quarkus:quarkus-fs-util:1.4.2:jar:test", "io.quarkus:quarkus-ide-launcher:3.40.2:jar:test", "io.quarkus:quarkus-value-registry:3.40.2:jar:test", "io.smallrye.common:smallrye-common-os:2.19.0:jar:test", "io.smallrye.config:smallrye-config:3.17.2:jar:test", "jakarta.annotation:jakarta.annotation-api:3.0.0:jar:test", "jakarta.enterprise:jakarta.enterprise.cdi-api:4.1.0:jar:test", "jakarta.inject:jakarta.inject-api:2.0.1:jar:test", "org.jboss.logging:jboss-logging:3.6.3.Final:jar:test", "org.jboss.logmanager:jboss-logmanager:3.2.2.Final:jar:test", "org.jboss.slf4j:slf4j-jboss-logmanager:2.0.2.Final:jar:test", "org.jboss.threads:jboss-threads:3.9.2:jar:test", "org.slf4j:slf4j-api:2.0.18:jar:test", "org.wildfly.common:wildfly-common:2.0.1:jar:test"]
 
 [[package]]
 id = "io.quarkus:quarkus-development-mode-spi"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/3e0e7daa9493ec15732321cdb73d985baf321dcb6ab5c272f6be0a7b334f5f1a/quarkus-development-mode-spi-3.40.1.2.jar"
-pom = "blobs/v2/sha256/27a9e8d55ae39c0dc7497248180c4e1e0ad9adc4d90fa508fd480dfa6f9a4f50/quarkus-development-mode-spi-3.40.1.2.pom"
-jarSha256 = "3e0e7daa9493ec15732321cdb73d985baf321dcb6ab5c272f6be0a7b334f5f1a"
-pomSha256 = "27a9e8d55ae39c0dc7497248180c4e1e0ad9adc4d90fa508fd480dfa6f9a4f50"
+jar = "blobs/v2/sha256/80f44f3b4c0541a998748e38ebb77ed079203e4d3346d1623b2b518f5b8963da/quarkus-development-mode-spi-3.40.2.jar"
+pom = "blobs/v2/sha256/fb21287ede0e790ab24a09687cf97ac003e1fed30c1da96d26d41ac818afcfd0/quarkus-development-mode-spi-3.40.2.pom"
+jarSha256 = "80f44f3b4c0541a998748e38ebb77ed079203e4d3346d1623b2b518f5b8963da"
+pomSha256 = "fb21287ede0e790ab24a09687cf97ac003e1fed30c1da96d26d41ac818afcfd0"
 members = ["modules/zolt-quarkus"]
 dependencies = ["io.smallrye.common:smallrye-common-os:2.19.0:jar:test", "org.jboss.logging:jboss-logging:3.6.3.Final:jar:test"]
 
@@ -1572,55 +1572,55 @@ dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-ide-launcher"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/04a64a69f62483e2c809a42181d81eadb633906dfd6051957b44ec3cbd5a80f7/quarkus-ide-launcher-3.40.1.2.jar"
-pom = "blobs/v2/sha256/dd0cab4bcf06b100ce3e594772d7074e73c23fc4e157fdbec5f5cff833899846/quarkus-ide-launcher-3.40.1.2.pom"
-jarSha256 = "04a64a69f62483e2c809a42181d81eadb633906dfd6051957b44ec3cbd5a80f7"
-pomSha256 = "dd0cab4bcf06b100ce3e594772d7074e73c23fc4e157fdbec5f5cff833899846"
+jar = "blobs/v2/sha256/7ecf05450e0b683883f75def03d50abfe469548d08c1bd21afcad82a81c65010/quarkus-ide-launcher-3.40.2.jar"
+pom = "blobs/v2/sha256/85e7e3fc8be14acb8c76f856ab0f65c78389dd6434e0916c2401363a6bb0352a/quarkus-ide-launcher-3.40.2.pom"
+jarSha256 = "7ecf05450e0b683883f75def03d50abfe469548d08c1bd21afcad82a81c65010"
+pomSha256 = "85e7e3fc8be14acb8c76f856ab0f65c78389dd6434e0916c2401363a6bb0352a"
 members = ["modules/zolt-quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-junit"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "provided"
 direct = true
-jar = "blobs/v2/sha256/ee28ca37a069fb77d37394eef6ba62893ff8da9acbc1efe6c624b3d8af7f867b/quarkus-junit-3.40.1.2.jar"
-pom = "blobs/v2/sha256/b63772b7383e1dbbd975c4bcde5acd11aaf7615856b914a053ddf156c507743a/quarkus-junit-3.40.1.2.pom"
-jarSha256 = "ee28ca37a069fb77d37394eef6ba62893ff8da9acbc1efe6c624b3d8af7f867b"
-pomSha256 = "b63772b7383e1dbbd975c4bcde5acd11aaf7615856b914a053ddf156c507743a"
+jar = "blobs/v2/sha256/a6489505e5b36d687b9a0d25d3d4da1b6199622f17c0815f3555c4a936d5eb06/quarkus-junit-3.40.2.jar"
+pom = "blobs/v2/sha256/5df4acee4f490ae5cb76feeb80b31d6b1a9751f38e91e12c7394df68e82412df/quarkus-junit-3.40.2.pom"
+jarSha256 = "a6489505e5b36d687b9a0d25d3d4da1b6199622f17c0815f3555c4a936d5eb06"
+pomSha256 = "5df4acee4f490ae5cb76feeb80b31d6b1a9751f38e91e12c7394df68e82412df"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-junit -> 3.40.1.2 from [versions].quarkus"]
+policies = ["version-ref: io.quarkus:quarkus-junit -> 3.40.2 from [versions].quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-test-common"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = true
-jar = "blobs/v2/sha256/86c0344015e5d976ba9da9e7d0eec55db57927a76984a1a97d2fa3a79c54e556/quarkus-test-common-3.40.1.2.jar"
-pom = "blobs/v2/sha256/0272fc015a0af12d4fe03d34c82e18ba8910f2784f3689fb3cd026fdd48f1cfb/quarkus-test-common-3.40.1.2.pom"
-jarSha256 = "86c0344015e5d976ba9da9e7d0eec55db57927a76984a1a97d2fa3a79c54e556"
-pomSha256 = "0272fc015a0af12d4fe03d34c82e18ba8910f2784f3689fb3cd026fdd48f1cfb"
+jar = "blobs/v2/sha256/e0f85eec884ebd0864434bb73970a6db0e7025c0a1eb537a78b0c636324ab1cf/quarkus-test-common-3.40.2.jar"
+pom = "blobs/v2/sha256/b78cf9b159c54530881563e71a585c9034065d4364ce3e803c76216fa4a813f7/quarkus-test-common-3.40.2.pom"
+jarSha256 = "e0f85eec884ebd0864434bb73970a6db0e7025c0a1eb537a78b0c636324ab1cf"
+pomSha256 = "b78cf9b159c54530881563e71a585c9034065d4364ce3e803c76216fa4a813f7"
 members = ["modules/zolt-quarkus"]
-policies = ["version-ref: io.quarkus:quarkus-test-common -> 3.40.1.2 from [versions].quarkus"]
+policies = ["version-ref: io.quarkus:quarkus-test-common -> 3.40.2 from [versions].quarkus"]
 dependencies = []
 
 [[package]]
 id = "io.quarkus:quarkus-value-registry"
-version = "3.40.1.2"
+version = "3.40.2"
 source = "central"
 scope = "test"
 direct = false
-jar = "blobs/v2/sha256/6805f5c53006a6ecdcc5d206b09a6d8c9771150fd8914f68feee038385b0be57/quarkus-value-registry-3.40.1.2.jar"
-pom = "blobs/v2/sha256/dcf080aa5e6594dca59ecb7155b85cb7c7d679f6aee69db5cad4e05b86b05488/quarkus-value-registry-3.40.1.2.pom"
-jarSha256 = "6805f5c53006a6ecdcc5d206b09a6d8c9771150fd8914f68feee038385b0be57"
-pomSha256 = "dcf080aa5e6594dca59ecb7155b85cb7c7d679f6aee69db5cad4e05b86b05488"
+jar = "blobs/v2/sha256/a6db88b1ed5efedc52667fd50eafe3e9d2cb64b642a454dedba291fe6b3be431/quarkus-value-registry-3.40.2.jar"
+pom = "blobs/v2/sha256/c4ed719d2da8607e9682719118219ae2e4c60b86a3999880eca4d7babc643f6b/quarkus-value-registry-3.40.2.pom"
+jarSha256 = "a6db88b1ed5efedc52667fd50eafe3e9d2cb64b642a454dedba291fe6b3be431"
+pomSha256 = "c4ed719d2da8607e9682719118219ae2e4c60b86a3999880eca4d7babc643f6b"
 members = ["modules/zolt-quarkus"]
 dependencies = []
 
@@ -2706,92 +2706,92 @@ dependencies = []
 kind = "edge-exclusion"
 id = "commons-io:commons-io"
 requested = "2.22.0"
-source = "io.quarkus:quarkus-test-common:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.1.2 to commons-io:commons-io"
+source = "io.quarkus:quarkus-test-common:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.2 to commons-io:commons-io"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus.arc:arc-processor"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus.arc:arc-processor"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus.arc:arc-processor"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-arc-dev"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus:quarkus-arc-dev"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus:quarkus-arc-dev"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-arc-test-supplement-decorator"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus:quarkus-arc-test-supplement-decorator"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus:quarkus-arc-test-supplement-decorator"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-arc-test-supplement"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus:quarkus-arc-test-supplement"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus:quarkus-arc-test-supplement"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-arc"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus:quarkus-arc"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus:quarkus-arc"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-bootstrap-gradle-resolver"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-test-common:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.1.2 to io.quarkus:quarkus-bootstrap-gradle-resolver"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-test-common:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.2 to io.quarkus:quarkus-bootstrap-gradle-resolver"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-bootstrap-maven-resolver"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-test-common:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.1.2 to io.quarkus:quarkus-bootstrap-maven-resolver"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-test-common:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.2 to io.quarkus:quarkus-bootstrap-maven-resolver"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-core-deployment"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus:quarkus-core-deployment"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus:quarkus-core-deployment"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-core-deployment"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-test-common:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.1.2 to io.quarkus:quarkus-core-deployment"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-test-common:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.2 to io.quarkus:quarkus-core-deployment"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-devui-deployment-spi"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus:quarkus-devui-deployment-spi"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus:quarkus-devui-deployment-spi"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.quarkus:quarkus-smallrye-context-propagation-spi"
-requested = "3.40.1.2"
-source = "io.quarkus:quarkus-arc-deployment:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.1.2 to io.quarkus:quarkus-smallrye-context-propagation-spi"
+requested = "3.40.2"
+source = "io.quarkus:quarkus-arc-deployment:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-arc-deployment:3.40.2 to io.quarkus:quarkus-smallrye-context-propagation-spi"
 
 [[policy]]
 kind = "edge-exclusion"
 id = "io.smallrye:jandex"
 requested = "3.6.0"
-source = "io.quarkus:quarkus-test-common:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.1.2 to io.smallrye:jandex"
+source = "io.quarkus:quarkus-test-common:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.2 to io.smallrye:jandex"
 
 [[policy]]
 kind = "edge-exclusion"
@@ -2804,8 +2804,8 @@ policy = "dependency edge exclusion from jakarta.interceptor:jakarta.interceptor
 kind = "edge-exclusion"
 id = "org.jboss.logging:commons-logging-jboss-logging"
 requested = "2.0.0.Final"
-source = "io.quarkus:quarkus-test-common:3.40.1.2"
-policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.1.2 to org.jboss.logging:commons-logging-jboss-logging"
+source = "io.quarkus:quarkus-test-common:3.40.2"
+policy = "dependency edge exclusion from io.quarkus:quarkus-test-common:3.40.2 to org.jboss.logging:commons-logging-jboss-logging"
 
 [[policy]]
 kind = "edge-exclusion"
